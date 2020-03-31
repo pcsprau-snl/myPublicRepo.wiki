@@ -5,13 +5,21 @@ Welcome to the myPublicRepo wiki!
 
 ### find command
 find files that have been modified in the last 24 hours,not owned by root, and do an ls -l on them
-note: mtime: File's  data  was  last modified n*24 hours ago. 
+note: mtime: File's  data  was  last modified n*24 hours ago.
 
 `find / -mtime -1 ! -user root -exec ls -l {} \;`
-
 ### Turning system services on/off
 `sudo systemctl start ssh`               Turn it on once
 
 `sudo systemctl enable ssh`              Enable for all time
 
 `sudo ss -antlp | grep sshd`            See if it is running. ss means socket statistics all, numeric, tcp, listening, process
+### Reverse search
+Do a ctrl-R and type in search string. To find the next one, do ctrl-R again.
+### Redirecting stderr
+`ls junk 2>error.txt`
+### Tools: grep, sed, cut, awk
+Using /etc/passwd, extract the user and home directory fields for all users for which the shell is set to /bin/false. Use awk to format the results
+
+`cat passwd | cut -d ":" -f1,6,7 | grep "/bin/false" | awk -F ":" '{print "The user " $1  " directory is" $2 }'`
+
