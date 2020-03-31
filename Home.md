@@ -22,4 +22,10 @@ Do a ctrl-R and type in search string. To find the next one, do ctrl-R again.
 Using /etc/passwd, extract the user and home directory fields for all users for which the shell is set to /bin/false. Use awk to format the results
 
 `cat passwd | cut -d ":" -f1,6,7 | grep "/bin/false" | awk -F ":" '{print "The user " $1  " directory is" $2 }'`
+### Options for diff
+* -c: context format  
+* -u: unified format
+* -y: side-by-side
+* (also vimdiff) 
+
 
