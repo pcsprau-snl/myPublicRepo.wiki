@@ -27,5 +27,20 @@ Using /etc/passwd, extract the user and home directory fields for all users for 
 * -u: unified format
 * -y: side-by-side
 * (also vimdiff) 
+### watch command
+`watch -n 5 w `  run the w command (users) every 5 seconds
+### Downloading files: wget, curl, axel
+**wget**: downloads files using http & ftp protocols
+
+`wget -O localFileName https://www.offensive-security.com/reports/....`
+
+**curl**: transfer data to/from a service using many different protocols
+
+`curl -o localFilename https://www.offensive-security.com/reports/...`
+
+**axel**: download accelerator transfers files from ftp or http server thru multiple connections. -n specifies number of connections to use. -a means concise
+
+`axel -a -n 20 -o localFilename https://www.offensive-security.com/reports...`
+
 
 
