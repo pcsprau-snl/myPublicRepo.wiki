@@ -14,4 +14,4 @@ note: mtime: File's  data  was  last modified n*24 hours ago.
 
 `sudo systemctl enable ssh`              Enable for all time
 
-`sudo ss -antlp | grep sshd`            See if it is running. ss means socket statistics
+`sudo ss -antlp | grep sshd`            See if it is running. ss means socket statistics all, numeric, tcp, listening, process
