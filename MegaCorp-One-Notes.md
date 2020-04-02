@@ -106,7 +106,18 @@ http://vpn.megacorpone.com/admin/
 
 ### employees not listed on the website:
 Stan Denvers
+
 Mike Schneakins
+
+Tanya Rivera - Lead developer trivera@megacorpone.com
+
+Tom Hudson - lead designer thudson@megacorpone.com
+
+Matt Smith - marketing - msmith@megacorpone.com
+
+xampp.users (Tanya Rivera)
+trivera:$apr1$A0vSKwao$GV3sgGAj53j.c3GkS4oUC0
+
 
 ## netcraft
 https://searchdns.netcraft.com
