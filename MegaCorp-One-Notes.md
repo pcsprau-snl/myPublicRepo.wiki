@@ -123,3 +123,48 @@ trivera:$apr1$A0vSKwao$GV3sgGAj53j.c3GkS4oUC0
 https://searchdns.netcraft.com
 
 ## recon-ng
+
+### kali@kali: theharvester -d megacorpone.com -b google
+
+-] Starting harvesting process for domain: megacorpone.com
+
+[-] Searching in Google:
+	Searching 0 results...
+	Searching 100 results...
+	Searching 200 results...
+	Searching 300 results...
+	Searching 400 results...
+	Searching 500 results...
+
+ Harvesting results
+
+
+[+] Emails found:
+------------------
+joe@megacorpone.com
+mcarlow@megacorpone.com
+first@megacorpone.com
+ 
+[+] Hosts found in search engines:
+------------------------------------
+
+Total hosts: 15
+
+[-] Resolving hostnames IPs... 
+ 
+50mail.megacorpone.com : empty
+60mail2.megacorpone.com : empty
+Ns1.megacorpone.com : 38.100.193.70
+Siem.megacorpone.com : 38.100.193.89
+Www.megacorpone.com : 38.100.193.76
+admin.megacorpone.com : 38.100.193.83
+beta.megacorpone.com : 38.100.193.88
+fs1.megacorpone.com : 38.100.193.82
+name.megacorpone.com : empty
+ns1.megacorpone.com : 38.100.193.70
+ns2.megacorpone.com : 38.100.193.80
+ns3.megacorpone.com : 38.100.193.90
+pdc.megacorpone.com : empty
+support.megacorpone.com : 173.246.47.170
+www.megacorpone.com : 38.100.193.76
+kali@kali:~$ 
