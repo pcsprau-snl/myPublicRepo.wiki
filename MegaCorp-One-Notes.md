@@ -88,7 +88,7 @@ Name Server: NS1.MEGACORPONE.COM
 Name Server: NS2.MEGACORPONE.COM
 Name Server: NS3.MEGACORPONE.COM
 
-### Google Hacking - see google hacking database for more
+## Google Hacking - see google hacking database for more
 site:megacorpone.com   :  limits search to a single domain
 
 filetype: php          :  limits search to a specified file type
@@ -107,3 +107,6 @@ http://vpn.megacorpone.com/admin/
 ### employees not listed on the website:
 Stan Denvers
 Mike Schneakins
+
+## netcraft
+https://searchdns.netcraft.com
