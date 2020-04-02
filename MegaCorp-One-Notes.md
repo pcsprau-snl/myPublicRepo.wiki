@@ -104,3 +104,6 @@ http://siem.megacorpone.com/ossim/session/login.php
 
 http://vpn.megacorpone.com/admin/
 
+### employees not listed on the website:
+Stan Denvers
+Mike Schneakins
