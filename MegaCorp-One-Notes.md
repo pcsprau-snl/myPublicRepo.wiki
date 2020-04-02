@@ -1,4 +1,15 @@
-https://www.megacorpone.com
+kali@kali:~$ host megacorpone.com
+* megacorpone.com mail is handled by 20 spool.mail.gandi.net.
+* megacorpone.com mail is handled by 50 mail.megacorpone.com.
+* megacorpone.com mail is handled by 60 mail2.megacorpone.com.
+* megacorpone.com mail is handled by 10 fb.mail.gandi.net.
+
+kali@kali:~$ host www.megacorpone.com
+
+www.megacorpone.com has address 38.100.193.76
+
+
+
 * Most email addresses are first initial and last name, but older ones may just be first name
 * They all have twitter accounts
 * The company has facebook, twitter, two others
