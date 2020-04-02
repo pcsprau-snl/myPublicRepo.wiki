@@ -17,9 +17,13 @@ ali@kali:~/workspace$ whois megacorpone.com
    Registrar Abuse Contact Email: abuse@support.gandi.net
    Registrar Abuse Contact Phone: +33.170377661
    Domain Status: clientTransferProhibited https://icann.org/epp#clientTransferProhibited
+
    **Name Server: NS1.MEGACORPONE.COM**
+
    **Name Server: NS2.MEGACORPONE.COM**
+
    **Name Server: NS3.MEGACORPONE.COM**
+
    DNSSEC: unsigned
    URL of the ICANN Whois Inaccuracy Complaint Form: https://www.icann.org/wicf/
 he Registry database contains ONLY .COM, .NET, .EDU domains and
